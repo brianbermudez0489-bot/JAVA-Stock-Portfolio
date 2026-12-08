@@ -6,3 +6,7 @@ out/
 *.class
 .DS_Store
 db.properties
+.classpath
+.project
+.settings/
+target/
